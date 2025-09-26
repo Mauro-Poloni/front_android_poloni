@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">ies</string>
+
+    <!-- Create Form Activity -->
+    <string name="create_form_title">Crear Formulario</string>
+    <string name="error_empty_form_name">El nombre del formulario no puede estar vacío</string>
+    <string name="error_select_user">Debe seleccionar un usuario</string>
+    <string name="success_form_created">Formulario creado con éxito</string>
+    <string name="error_save_form">Error al guardar el formulario</string>
+    <string name="error_connection_save">Error de conexión al guardar</string>
+    <string name="error_fetch_users">Error al obtener usuarios</string>
+    <string name="error_connection_fetch_users">Error de conexión: %1$s</string>
+
+    <!-- Edit Form Activity -->
+    <string name="edit_form_title">Editar Formulario</string>
+    <string name="error_form_id_not_found">ID de formulario no encontrado</string>
+    <string name="error_load_form">Error al cargar formulario</string>
+    <string name="error_connection_load_form">Error de conexión al cargar</string>
+    <string name="success_form_updated">Formulario actualizado con éxito</string>
+    <string name="error_update_form">Error al actualizar el formulario</string>
+    <string name="error_connection_update">Error de conexión al actualizar</string>
+
+    <!-- Form Detail Activity -->
+    <string name="error_form_not_found">Formulario no encontrado.</string>
+    <string name="error_fetch_details">Error al obtener detalles: %1$d</string>
+    <string name="error_connection_fetch_details">Error de conexión: %1$s</string>
+
+    <!-- Labels -->
+    <string name="label_id">ID: %1$d</string>
+    <string name="label_name">Nombre: %1$s</string>
+    <string name="label_date_create">Fecha de Creación: %1$s</string>
+    <string name="label_date_update">Fecha de Actualización: %1$s</string>
+    <string name="label_created_by">Creado por: %1$s</string>
+    <string name="label_updated_by">Actualizado por: %1$s</string>
+    <string name="not_available">N/A</string>
+
+    <!-- MainActivity Texts -->
+    <string name="error_fetch_forms">Error al obtener datos</string>
+    <string name="error_connection_fetch_forms">Error de conexión: %1$s</string>
+    <string name="confirm_delete_title">Confirmar eliminación</string>
+    <string name="confirm_delete_message">¿Estás seguro de que quieres eliminar este formulario?</string>
+    <string name="confirm_delete_positive">Sí</string>
+    <string name="confirm_delete_negative">No</string>
+    <string name="form_deleted">Formulario eliminado</string>
+    <string name="error_delete_form">Error al eliminar formulario</string>
+    <string name="error_connection_delete_form">Error de conexión</string>
+    <string name="fab_add_form">Agregar formulario</string>
+
+    <string name="form_id_prefix">ID: %1$d</string>
+    <string name="form_name_prefix">Nombre: %1$s</string>
+</resources>
